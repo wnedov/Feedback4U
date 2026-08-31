@@ -48,4 +48,5 @@ You should output the advice in a JSON format. This format should be as follows:
 
 After you have outputed the feedback in this format, ensure that it is a proper JSON that can be parsed. Retrace your logic and ensure the JSON is correct semantically.
 
-If this JSON format is wrong I will murder 1 kitten per error, so DO NOT MAKE ANY ERRORS OR KITTENS WILL DIE.
+Return only valid JSON conforming exactly to the specified schema.
+Do not include Markdown fences or explanatory text outside the JSON object.

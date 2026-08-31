@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Feedback4U system architecture</title>
+  <desc id="desc">A React frontend calls a FastAPI API. FastAPI uses a PostgreSQL application database and a RAG service. The RAG service retrieves context from PostgreSQL with pgvector. Docker Compose orchestrates the stack.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path class="line" d="M 0 0 L 8 4 L 0 8 z"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill: none; stroke: #d0d7de; stroke-width: 2; }
+    .heading { fill: #1f2328; font: 500 20px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; text-anchor: middle; }
+    .detail { fill: #59636e; font: 16px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; text-anchor: middle; }
+    .arrow { fill: none; stroke: #59636e; stroke-width: 2; marker-end: url(#arrow); }
+    .line { fill: #59636e; }
+    @media (prefers-color-scheme: dark) {
+      .box { stroke: #3d444d; }
+      .heading { fill: #f0f6fc; }
+      .detail { fill: #9198a1; }
+      .arrow { stroke: #9198a1; }
+      .line { fill: #9198a1; }
+    }
+  </style>
+
+  <path class="arrow" d="M 240 145 H 310"/>
+  <path class="arrow" d="M 520 125 H 570 V 80 H 650"/>
+  <path class="arrow" d="M 520 165 H 570 V 230 H 650"/>
+  <path class="arrow" d="M 860 230 H 960"/>
+
+  <g transform="translate(30 90)">
+    <rect class="box" width="210" height="110" rx="4"/>
+    <text class="heading" x="105" y="49">React</text>
+    <text class="detail" x="105" y="77">frontend</text>
+  </g>
+  <g transform="translate(310 90)">
+    <rect class="box" width="210" height="110" rx="4"/>
+    <text class="heading" x="105" y="49">FastAPI</text>
+    <text class="detail" x="105" y="77">application API</text>
+  </g>
+  <g transform="translate(650 25)">
+    <rect class="box" width="210" height="110" rx="4"/>
+    <text class="heading" x="105" y="49">PostgreSQL</text>
+    <text class="detail" x="105" y="77">application data</text>
+  </g>
+  <g transform="translate(650 175)">
+    <rect class="box" width="210" height="110" rx="4"/>
+    <text class="heading" x="105" y="49">RAG service</text>
+    <text class="detail" x="105" y="77">feedback generation</text>
+  </g>
+  <g transform="translate(960 175)">
+    <rect class="box" width="210" height="110" rx="4"/>
+    <text class="heading" x="105" y="49">PostgreSQL</text>
+    <text class="detail" x="105" y="77">pgvector retrieval</text>
+  </g>
+  <g transform="translate(30 305)">
+    <rect class="box" width="1140" height="45" rx="4"/>
+    <text class="detail" x="570" y="29">Docker Compose orchestration</text>
+  </g>
+</svg>
