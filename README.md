@@ -15,6 +15,12 @@ My work focused on application integration and reliability:
 - Added an explicit Gemini response schema so rubric feedback is returned as machine-readable JSON.
 - Improved frontend handling of alternate or malformed feedback structures, criteria rendering, grade calculation, and missing or non-numeric grade values.
 
+## Running Prototype
+
+<p align="center"><img src="assets/running-prototype.jpg" alt="Feedback4U web application running locally through Docker Compose" width="100%"></p>
+
+The containerised development stack serves the React application together with the application API, retrieval service, and databases.
+
 ## System Overview
 
 <p align="center"><img src="assets/system-architecture.svg" alt="React frontend connected to FastAPI, PostgreSQL application data, a RAG service, and PostgreSQL pgvector retrieval, orchestrated with Docker Compose" width="100%"></p>
